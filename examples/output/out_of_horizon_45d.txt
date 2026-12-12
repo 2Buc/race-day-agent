@@ -1,0 +1,51 @@
+[mode: deterministic | tools: fetch_conditions -> build_race_plan]
+========================================================================
+RACE-DAY PLAN  Playa Blanca 5K (45 days out)  (open_water_swim, 2027-01-26 09:00)
+========================================================================
+Status: OUT_OF_HORIZON - UNVERIFIED BASELINE (no conditions invented)
+Missing: water_temp_c, wave_height_m, air_temp_c, wind_kmh
+Course: distance-only - 5.00 km
+Estimate: 1:24:05  (avg 1:41/100 m; 09:00 -> 10:24 local)
+
+Briefing:
+OUT_OF_HORIZON: baseline only, target 1:24:05. Missing water_temp_c, wave_height_m, air_temp_c, wind_kmh; re-run when data is live.
+WATER_TEMP_UNKNOWN: Water temperature not available; thermal kit decision is deferred to race morning.
+Must-pack: Full wetsuit + neoprene cap packed; decide on race morning; Bright cap + tow float; Anti-chafe (neck, armpits).
+Fuel 60 g carbs/h, 250 ml/h, 125 mg sodium/h.
+
+Conditions over race window:
+  not available - nothing shown rather than guessed
+  water_temp_c MISSING
+  wave_height_m MISSING
+  air_temp_c   MISSING
+  wind_kmh     MISSING
+
+Pacing:
+  CSS 1:35/100 m -> race 1:41/100 m (wetsuit x1.0, waves x1.0)
+  0-1 km          1:41/100m  @ 0:16:49
+  1-2 km          1:41/100m  @ 0:33:38
+  2-3 km          1:41/100m  @ 0:50:27
+  3-4 km          1:41/100m  @ 1:07:16
+  4-5 km          1:41/100m  @ 1:24:05
+
+Fuel: 60 g carbs/h | 250 ml/h | 125 mg Na/h  (totals 84 g / 350 ml / 175 mg)
+  pre: 2-3 h before: ~140 g carbs (≈2 g/kg) + 500 ml fluid with ~250 mg sodium.
+  0:45  feed: 30 g carbs in 125 ml drink (warm or cool per race-morning water reading) (+62 mg sodium), <10 s on your back
+
+Gear:
+  [must       ] Full wetsuit + neoprene cap packed; decide on race morning - Water temperature unavailable: do not guess, use the official reading on the day.
+  [must       ] Bright cap + tow float - Visibility to boats, kayaks and safety crew.
+  [must       ] Anti-chafe (neck, armpits) - Salt water and repeated strokes.
+  [recommended] Tinted + clear goggles (light unknown) - Cloud cover unavailable.
+
+Flags:
+  [!!] UNVERIFIED_BASELINE: OUT_OF_HORIZON: race date is outside the forecast horizon. Missing: water_temp_c, wave_height_m, air_temp_c, wind_kmh. Baseline plan only; no conditions were invented. Re-run when live data covers the race window.
+  [! ] WATER_TEMP_UNKNOWN: Water temperature not available; thermal kit decision is deferred to race morning.
+
+Assumptions:
+  - No GPX: course treated as flat.
+  - Swim fluid/sodium use a temperature-neutral baseline (250 ml/h, 500 mg/L) because water temperature is unavailable.
+  - No wetsuit speed benefit assumed in pacing (water temperature unknown).
+
+Sources:
+  - Deterministic engine: Riegel pacing, Minetti grade cost, rule-based fuelling & gear thresholds

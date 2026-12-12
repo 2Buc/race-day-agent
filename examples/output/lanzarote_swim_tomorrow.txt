@@ -1,0 +1,58 @@
+[mode: deterministic | tools: fetch_conditions -> build_race_plan]
+========================================================================
+RACE-DAY PLAN  Playa Blanca 5K open-water swim  (open_water_swim, 2026-12-13 09:00)
+========================================================================
+Status: OK - verified against live data fetched 2026-12-12 17:11 UTC
+Course: distance-only - 5.00 km
+Estimate: 1:24:53  (avg 1:42/100 m; 09:00 -> 10:24 local, Atlantic/Canary)
+
+Briefing:
+Verified with live Open-Meteo data. Target 1:24:53.
+Must-pack: No wetsuit: textile or skin suit; Bright cap + tow float; Anti-chafe (neck, armpits).
+Fuel 60 g carbs/h, 335 ml/h, 234 mg sodium/h.
+
+Conditions over race window:
+  Water temp   21.4 °C
+  Wave height  0.66 m
+  Wave period  8.15 to 8.2 s
+  Swell        0.36 to 0.44 m
+  Current      0.4 km/h
+  Air temp     19 to 20.9 °C
+  Feels like   18.5 to 19.8 °C
+  Humidity     62 to 70 %
+  Rain prob.   0 %
+  Rain         0 mm/h
+  Wind         10 to 15 km/h
+  Gusts        21.2 to 24.5 km/h
+  UV index     0.5 to 2.7
+  Cloud        70 to 92 %
+
+Pacing:
+  CSS 1:35/100 m -> race 1:42/100 m (wetsuit x1.0, waves x1.0096)
+  0-1 km          1:42/100m  @ 0:16:59
+  1-2 km          1:42/100m  @ 0:33:57
+  2-3 km          1:42/100m  @ 0:50:56
+  3-4 km          1:42/100m  @ 1:07:54
+  4-5 km          1:42/100m  @ 1:24:53
+
+Fuel: 60 g carbs/h | 335 ml/h | 234 mg Na/h  (totals 85 g / 474 ml / 332 mg)
+  pre: 2-3 h before: ~140 g carbs (≈2 g/kg) + 500 ml fluid with ~350 mg sodium.
+  0:45  feed: 30 g carbs in 168 ml cool drink (+117 mg sodium), <10 s on your back
+
+Gear:
+  [must       ] No wetsuit: textile or skin suit - water 21.4 °C (warm): overheating risk.
+  [must       ] Bright cap + tow float - Visibility to boats, kayaks and safety crew.
+  [must       ] Anti-chafe (neck, armpits) - Salt water and repeated strokes.
+  [recommended] Clear or light-tint goggles - Sighting into the light.
+
+Flags:
+  [i ] WARM_WATER: water 21.4 °C (warm): no wetsuit; cool feeds if you take any.
+
+Assumptions:
+  - No GPX: course treated as flat.
+
+Sources:
+  - Open-Meteo Forecast API (https://api.open-meteo.com/v1/forecast)
+  - Open-Meteo Marine API (https://marine-api.open-meteo.com/v1/marine)
+  - Weather & marine data by Open-Meteo.com (CC BY 4.0)
+  - Deterministic engine: Riegel pacing, Minetti grade cost, rule-based fuelling & gear thresholds

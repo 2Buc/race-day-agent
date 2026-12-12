@@ -1,0 +1,66 @@
+[mode: deterministic | tools: parse_gpx -> fetch_conditions -> build_race_plan]
+========================================================================
+RACE-DAY PLAN  Surrey Hills Trail 25K  (trail_run, 2026-12-13 09:00)
+========================================================================
+Status: OK - verified against live data fetched 2026-12-12 17:11 UTC
+Course: Surrey Hills Trail 25K (sample) - 25.00 km, +712 m / -710 m
+Estimate: 2:17:33  (avg 5:30/km; 09:00 -> 11:17 local, Europe/London)
+
+Briefing:
+Verified with live Open-Meteo data. Target 2:17:33.
+Must-pack: Long sleeve, gloves, headband; Lugged trail shoes; Soft flasks: carry ≥500 ml.
+Fuel 60 g carbs/h, 400 ml/h, 200 mg sodium/h.
+
+Conditions over race window:
+  Air temp     7.4 to 8.7 °C
+  Feels like   4.3 to 5.6 °C
+  Humidity     82 to 86 %
+  Rain prob.   0 %
+  Rain         0 mm/h
+  Wind         13 to 13.7 km/h
+  Gusts        25.6 to 27.4 km/h
+  UV index     0 to 0.25
+  Cloud        100 %
+
+Pacing:
+  Threshold 4:24/km -> flat-equivalent 29.83 km, base 4:37/km, heat x1.0, surface x1.06
+  km 0-1            7:03/km + 69/- 14 m  @ 0:07:03  <- climb: run easy, short steps
+  km 1-2            7:28/km + 80/- 42 m  @ 0:14:31  <- steep climb: power-hike, keep HR in check
+  km 2-3            6:26/km + 52/- 34 m  @ 0:20:57  <- climb: run easy, short steps
+  km 3-4            5:16/km + 21/- 35 m  @ 0:26:13
+  km 4-5            5:45/km + 35/- 40 m  @ 0:31:58
+  km 5-6            5:49/km + 37/- 22 m  @ 0:37:47
+  km 6-7            5:07/km + 20/- 20 m  @ 0:42:54
+  km 7-8            5:51/km + 38/-  8 m  @ 0:48:46
+  km 8-9            4:49/km + 12/- 57 m  @ 0:53:35
+  km 9-10           4:37/km +  8/- 39 m  @ 0:58:12
+  km 10-11          4:22/km +  3/- 62 m  @ 1:02:34
+  km 11-12          4:29/km +  3/- 28 m  @ 1:07:03
+  km 12-13          6:00/km + 38/-  2 m  @ 1:13:04  <- climb: run easy, short steps
+  km 13-14          5:20/km + 26/- 17 m  @ 1:18:24
+  km 14-15          5:27/km + 27/- 10 m  @ 1:23:51
+  km 15-16          5:28/km + 27/- 15 m  @ 1:29:19
+  km 16-17          5:19/km + 23/- 12 m  @ 1:34:38
+  km 17-18          5:33/km + 28/- 41 m  @ 1:40:11
+  km 18-19          6:55/km + 67/-  2 m  @ 1:47:05  <- climb: run easy, short steps
+  km 19-20          5:50/km + 35/-  5 m  @ 1:52:55
+  km 20-21          4:47/km +  8/- 16 m  @ 1:57:42
+  km 21-22          5:24/km + 28/- 27 m  @ 2:03:06
+  km 22-23          4:43/km +  9/- 24 m  @ 2:07:49
+  km 23-24          5:04/km + 12/-109 m  @ 2:12:53  <- steep descent: stay controlled, save quads
+  km 24-25          4:40/km +  6/- 28 m  @ 2:17:33
+
+Fuel: 60 g carbs/h | 400 ml/h | 200 mg Na/h  (totals 138 g / 917 ml / 458 mg)
+  pre: 2-3 h before: ~140 g carbs (≈2 g/kg) + 500 ml fluid with ~250 mg sodium.
+  Every 20 min from 0:20: ~20 g carbs + ~133 ml fluid.
+  Sodium ~200 mg/h (≈500 mg per litre of fluid) via drink mix or capsules.
+
+Gear:
+  [must       ] Long sleeve, gloves, headband - Feels like 4 °C.
+  [must       ] Lugged trail shoes - Off-road grip, especially on descents.
+  [must       ] Soft flasks: carry ≥500 ml - About 1 h of fluid between aid points.
+
+Sources:
+  - Open-Meteo Forecast API (https://api.open-meteo.com/v1/forecast)
+  - Weather & marine data by Open-Meteo.com (CC BY 4.0)
+  - Deterministic engine: Riegel pacing, Minetti grade cost, rule-based fuelling & gear thresholds
